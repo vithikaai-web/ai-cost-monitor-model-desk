@@ -1,73 +1,90 @@
-# Pricing sync — 2026-11-01 12:05 UTC
+# Pricing sync — 2026-12-02 00:30 UTC
 
-Checked 452 catalog entries, tracking 11 providers.
+Checked 469 catalog entries, tracking 11 providers.
 
-## Price/context changes (49)
-- DeepSeek · DeepSeek: DeepSeek V4.1 Flash: $0.03/$0.5 → $0.045/$0.5, context 1048576 → 1048576
-- DeepSeek · DeepSeek: DeepSeek V4.1 Flash (batch): $0.112/$0.336 → $0.05/$0.15, context 1048576 → 1048576
-- Google · Google: Gemini 3.8 Flash: $0.75/$3.75 → $0.825/$4.125, context 1048576 → 1048576
-- Zhipu AI · Z.ai: GLM 5.3 Flash: $0.15/$0.5 → $0.0285/$0.0923, context 1048576 → 1048576
-- Zhipu AI · Z.ai: GLM 5.3 Flash (batch): $0.06/$0.2 → $0.05/$0.18, context 1048576 → 1048576
-- Zhipu AI · Z.ai: GLM 5.3: $0.2219/$3.39 → $0.08/$3.6, context 1048576 → 1048576
-- Alibaba · Qwen: Qwen3.8 27B: $0.42/$3.0 → $0.15/$1.875, context 1000000 → 1000000
-- DeepSeek · DeepSeek: DeepSeek V4 Pro 0813: $0.66/$1.98 → $0.115/$4.0, context 1048576 → 1048576
-- DeepSeek · DeepSeek: DeepSeek V4 Flash 0731: $0.0108/$1.28 → $0.119/$0.238, context 1048576 → 1048576
-- Moonshot AI · MoonshotAI: Kimi K3: $0.7066/$10.0 → $0.192/$15.0, context 1048576 → 1048576
-- OpenAI · OpenAI: GPT-5.6 Sol Pro (batch): $1.0/$5.0 → $2.0/$10.0, context 1050000 → 1050000
-- OpenAI · OpenAI: GPT-5.6 Sol: $2.0/$10.0 → $4.0/$20.0, context 1050000 → 1050000
-- OpenAI · OpenAI: GPT-5.6 Sol (batch): $1.0/$5.0 → $2.0/$10.0, context 1050000 → 1050000
-- Zhipu AI · Z.ai: GLM 5.2: $0.41/$3.99 → $0.006/$6.8, context 1048576 → 1048576
-- Moonshot AI · MoonshotAI: Kimi K2.7 Code: $0.6712/$3.35 → $0.6/$3.5, context 262144 → 262144
-- Alibaba · Qwen: Qwen3.6 35B A3B: $0.15/$1.0 → $0.1/$0.9, context 262144 → 262144
-- Alibaba · Qwen: Qwen3.6 27B: $0.32/$3.2 → $0.45/$2.7, context 262144 → 262144
-- DeepSeek · DeepSeek: DeepSeek V4 Pro 0423: $0.2088/$0.4176 → $1.6/$3.2, context 1048576 → 1048576
-- DeepSeek · DeepSeek: DeepSeek V4 Flash 0423: $0.042/$0.084 → $0.091/$0.182, context 1048576 → 1048576
-- Moonshot AI · MoonshotAI: Kimi K2.6: $0.4341/$1.828 → $0.65/$3.41, context 262144 → 262144
-- Zhipu AI · Z.ai: GLM 5.1: $0.9646/$3.0316 → $1.4/$4.4, context 204800 → 204800
-- Google · Google: Gemma 4 26B A4B : $0.09/$0.3 → $0.0675/$0.225, context 262144 → 262144
-- Google · Google: Gemma 4 31B: $0.09/$0.34 → $0.2/$0.4, context 262144 → 262144
-- MiniMax · MiniMax: MiniMax M2.7: $0.21/$0.84 → $0.3/$1.2, context 204800 → 204800
-- Alibaba · Qwen: Qwen3.5-9B: $0.1/$0.15 → $0.17/$0.25, context 262144 → 262144
-- Alibaba · Qwen: Qwen3.5-35B-A3B: $0.1625/$1.3 → $0.14/$1.0, context 262144 → 262144
-- Alibaba · Qwen: Qwen3.5-27B: $0.195/$1.56 → $0.26/$2.6, context 262144 → 262144
-- Alibaba · Qwen: Qwen3.5 397B A17B: $0.55/$3.5 → $0.5/$3.6, context 262144 → 262144
-- MiniMax · MiniMax: MiniMax M2.5: $0.27/$1.08 → $0.27/$0.95, context 204800 → 204800
-- Zhipu AI · Z.ai: GLM 5: $0.6/$1.92 → $1.0/$3.2, context 204800 → 204800
-- Moonshot AI · MoonshotAI: Kimi K2.5: $0.45/$2.25 → $0.5/$2.5, context 262144 → 262144
-- DeepSeek · DeepSeek: DeepSeek V3.2: $0.28/$0.42 → $0.26/$0.38, context 163840 → 163840
-- MiniMax · MiniMax: MiniMax M2: $0.3/$1.2 → $0.255/$1.02, context 204800 → 204800
-- Alibaba · Qwen: Qwen3 VL 8B Instruct: $0.117/$0.455 → $0.25/$0.75, context 262144 → 262144
-- Alibaba · Qwen: Qwen3 VL 30B A3B Thinking: $0.2/$2.4 → $0.29/$1.0, context 262144 → 262144
-- Zhipu AI · Z.ai: GLM 4.6: $0.43/$1.75 → $0.5/$2.0, context 204800 → 204800
-- DeepSeek · DeepSeek: DeepSeek V3.1 Terminus: $0.3/$1.0 → $0.27/$1.0, context 163840 → 163840
-- Alibaba · Qwen: Qwen3 Next 80B A3B Instruct: $0.1/$1.1 → $0.09/$1.1, context 262144 → 262144
-- OpenAI · OpenAI: gpt-oss-120b: $0.037/$0.17 → $0.016/$0.059, context 131072 → 131072
-- OpenAI · OpenAI: gpt-oss-20b: $0.018/$0.09 → $0.03/$0.13, context 131072 → 131072
-- Alibaba · Qwen: Qwen3 30B A3B Instruct 2507: $0.0481/$0.193 → $0.1/$0.3, context 262144 → 262144
-- Alibaba · Qwen: Qwen3 235B A22B Thinking 2507: $0.23/$2.3 → $0.45/$3.5, context 131072 → 128000
-- Alibaba · Qwen: Qwen3 235B A22B Instruct 2507: $0.0875/$0.35 → $0.09/$0.55, context 262144 → 262144
-- Mistral · Mistral: Mistral Small 3.2 24B: $0.0938/$0.25 → $0.075/$0.2, context 256000 → 256000
-- Alibaba · Qwen: Qwen3 30B A3B: $0.12/$0.5 → $0.12/$0.5, context 131072 → 40960
-- Alibaba · Qwen: Qwen3 14B: $0.12/$0.24 → $0.12/$0.24, context 131072 → 40960
-- Meta · Meta: Llama 4 Maverick: $0.1875/$0.6525 → $0.1875/$0.6525, context 1048576 → 524288
-- Google · Google: Gemma 3 27B: $0.08/$0.45 → $0.08/$0.35, context 131072 → 131072
-- Mistral · Mistral: Mistral Nemo: $0.019/$0.03 → $0.029/$0.03, context 131072 → 131072
+## Price/context changes (48)
+- Moonshot AI · MoonshotAI: Kimi K3.1 Pro: $2.0/$10.0 → $0.253/$8.8, context 1048576 → 1048576
+- MiniMax · MiniMax: MiniMax M3.1 Flash: $0.15/$0.6 → $0.075/$0.3, context 1048576 → 1048576
+- DeepSeek · DeepSeek: DeepSeek V4.1 Flash 1017: $0.15/$0.6 → $0.02/$0.2, context 1048576 → 1048576
+- Google · Google: Gemini 4 Argon: $2.0/$10.0 → $4.0/$20.0, context 1048576 → 1048576
+- Google · Google: Gemini 4 Argon (batch): $1.0/$5.0 → $2.0/$10.0, context 1048576 → 1048576
+- Zhipu AI · Z.ai: GLM 5.3 Prime: $2.8/$8.8 → $1.68/$5.28, context 1000000 → 1000000
+- DeepSeek · DeepSeek: DeepSeek V4.1 Flash: $0.045/$0.5 → $0.051/$0.567, context 1048576 → 1048576
+- Zhipu AI · Z.ai: GLM 5.3 Flash: $0.0285/$0.0923 → $0.15/$0.5, context 1048576 → 1048576
+- Zhipu AI · Z.ai: GLM 5.3 Flash (batch): $0.05/$0.18 → $0.023/$0.068, context 1048576 → 1048576
+- Zhipu AI · Z.ai: GLM 5.3: $0.08/$3.6 → $0.0699/$1.4, context 1048576 → 1048576
+- Zhipu AI · Z.ai: GLM 5.3 (batch): $0.45/$2.0 → $0.28/$1.249, context 1048576 → 1048576
+- Alibaba · Qwen: Qwen3.8 27B: $0.15/$1.875 → $0.06/$1.96, context 1000000 → 1024000
+- Alibaba · Qwen: Qwen3.8 2.4T A95B: $2.0/$6.0 → $2.0/$6.0, context 1048576 → 1000000
+- DeepSeek · DeepSeek: DeepSeek V4 Pro 0813: $0.115/$4.0 → $0.111/$4.3, context 1048576 → 1048576
+- DeepSeek · DeepSeek: DeepSeek V4 Flash 0731: $0.119/$0.238 → $0.0456/$0.27, context 1048576 → 1048576
+- DeepSeek · DeepSeek: DeepSeek V4 Flash 0731 (batch): $0.14/$0.28 → $0.048/$0.144, context 1048576 → 1048576
+- Moonshot AI · MoonshotAI: Kimi K3: $0.192/$15.0 → $0.192/$16.0, context 1048576 → 1048576
+- OpenAI · OpenAI: GPT-5.6 Sol Pro: $4.0/$20.0 → $5.0/$30.0, context 1050000 → 1050000
+- OpenAI · OpenAI: GPT-5.6 Sol Pro (batch): $2.0/$10.0 → $2.5/$15.0, context 1050000 → 1050000
+- OpenAI · OpenAI: GPT-5.6 Sol: $4.0/$20.0 → $5.0/$30.0, context 1050000 → 1050000
+- OpenAI · OpenAI: GPT-5.6 Sol (batch): $2.0/$10.0 → $2.5/$15.0, context 1050000 → 1050000
+- Zhipu AI · Z.ai: GLM 5.2: $0.006/$6.8 → $0.007/$5.8, context 1048576 → 1048576
+- Moonshot AI · MoonshotAI: Kimi K2.7 Code: $0.6/$3.5 → $0.63/$3.5, context 262144 → 262144
+- MiniMax · MiniMax: MiniMax M3 (batch): $0.3/$1.2 → $0.224/$0.88, context 524288 → 524288
+- Alibaba · Qwen: Qwen3.6 35B A3B: $0.1/$0.9 → $0.1/$0.89, context 262144 → 262144
+- Alibaba · Qwen: Qwen3.6 27B: $0.45/$2.7 → $0.25/$2.0, context 262144 → 262144
+- DeepSeek · DeepSeek: DeepSeek V4 Pro 0423: $1.6/$3.2 → $0.7539/$1.5099, context 1048576 → 1048576
+- DeepSeek · DeepSeek: DeepSeek V4 Flash 0423: $0.091/$0.182 → $0.12/$0.17, context 1048576 → 1048576
+- Google · Google: Gemma 4 26B A4B : $0.0675/$0.225 → $0.0765/$0.255, context 262144 → 262144
+- MiniMax · MiniMax: MiniMax M2.7: $0.3/$1.2 → $0.6/$1.8, context 204800 → 196608
+- Alibaba · Qwen: Qwen3.5-9B: $0.17/$0.25 → $0.083/$0.122, context 262144 → 262144
+- MiniMax · MiniMax: MiniMax M2.5: $0.27/$0.95 → $0.3/$1.2, context 204800 → 65536
+- Moonshot AI · MoonshotAI: Kimi K2.5: $0.5/$2.5 → $0.6/$3.0, context 262144 → 262144
+- Zhipu AI · Z.ai: GLM 4.7 Flash: $0.0605/$0.4 → $0.0605/$0.4, context 200000 → 131072
+- Zhipu AI · Z.ai: GLM 4.7: $0.6/$2.2 → $0.4/$1.75, context 204800 → 204800
+- OpenAI · OpenAI: gpt-oss-safeguard-20b: $0.075/$0.3 → $0.17/$0.36, context 131072 → 131072
+- Zhipu AI · Z.ai: GLM 4.6: $0.5/$2.0 → $0.5/$2.0, context 204800 → 202752
+- Alibaba · Qwen: Qwen3 Next 80B A3B Instruct: $0.09/$1.1 → $0.1/$1.1, context 262144 → 262144
+- OpenAI · OpenAI: gpt-oss-120b: $0.016/$0.059 → $0.03/$0.187, context 131072 → 131072
+- OpenAI · OpenAI: gpt-oss-20b: $0.03/$0.13 → $0.17/$0.36, context 131072 → 131072
+- Zhipu AI · Z.ai: GLM 4.5 Air: $0.13/$0.85 → $0.2/$1.1, context 131072 → 131072
+- Alibaba · Qwen: Qwen3 235B A22B Instruct 2507: $0.09/$0.55 → $0.14/$0.8, context 262144 → 262144
+- DeepSeek · DeepSeek: R1 0528: $0.5/$2.15 → $0.5/$2.18, context 163840 → 163840
+- Meta · Meta: Llama 4 Maverick: $0.1875/$0.6525 → $0.35/$1.0, context 524288 → 524288
+- DeepSeek · DeepSeek: DeepSeek V3 0324: $0.29/$1.14 → $0.25/$1.0, context 163840 → 163840
+- Google · Google: Gemma 3 27B: $0.08/$0.35 → $0.08/$0.45, context 131072 → 131072
+- Meta · Meta: Llama 3.3 70B Instruct: $0.1/$0.32 → $0.59/$0.79, context 131072 → 131072
+- Meta · Meta: Llama 3.1 70B Instruct: $0.4/$0.4 → $0.72/$0.72, context 131072 → 131072
 
-## New models added — need your review (16)
-- OpenAI · OpenAI: GPT-6.1 Terra Pro: $1.0/$5.0, context 1050000
-- OpenAI · OpenAI: GPT-6.1 Terra Pro (batch): $0.5/$2.5, context 1050000
-- OpenAI · OpenAI: GPT-6.1 Terra: $1.0/$5.0, context 1050000
-- OpenAI · OpenAI: GPT-6.1 Terra (batch): $0.5/$2.5, context 1050000
-- Moonshot AI · MoonshotAI: Kimi K3.1 Pro: $2.0/$10.0, context 1048576
-- MiniMax · MiniMax: MiniMax M3.1 Flash: $0.15/$0.6, context 1048576
-- DeepSeek · DeepSeek: DeepSeek V4.1 Flash 1017: $0.15/$0.6, context 1048576
-- Google · Google: Gemini 4 Argon: $2.0/$10.0, context 1048576
-- Google · Google: Gemini 4 Argon (batch): $1.0/$5.0, context 1048576
-- Anthropic · Anthropic: Claude Haiku 5.5: $0.1/$0.5, context 1000000
-- Anthropic · Anthropic: Claude Haiku 5.5 (batch): $0.05/$0.25, context 1000000
-- Google · Google: Nano Banana 2.1: $1.5/$7.5, context 65536
-- Mistral · Mistral: Mistral Large 4: $0.7/$2.1, context 1048576
-- OpenAI · OpenAI: GPT-6.1 Sol Pro (batch): $1.0/$5.0, context 1050000
-- OpenAI · OpenAI: GPT-6.1 Sol (batch): $1.0/$5.0, context 1050000
-- Alibaba · Qwen: Qwen3.7 Plus (batch): $0.23/$0.92, context 262144
+## New models added — need your review (34)
+- Mistral · Mistral: Pixtral Large 2502: $2.0/$6.0, context 128000
+- Google · Google: Gemini 4 Neon: $3.0/$15.0, context 1048576
+- Google · Google: Gemini 4 Neon (batch): $1.5/$7.5, context 1048576
+- OpenAI · OpenAI: GPT-6.2 Astra Pro: $8.0/$40.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Astra Pro (batch): $4.0/$20.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Astra: $8.0/$40.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Astra (batch): $4.0/$20.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Sol Pro: $2.0/$10.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Sol Pro (batch): $1.0/$5.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Sol: $2.0/$10.0, context 1050000
+- OpenAI · OpenAI: GPT-6.2 Sol (batch): $1.0/$5.0, context 1050000
+- Alibaba · Qwen: Qwen4 Max: $1.425/$4.275, context 1000000
+- Google · Google: Gemini 4 Hydrogen: $1.5/$7.5, context 1048576
+- Google · Google: Gemini 4 Hydrogen (batch): $0.75/$3.75, context 1048576
+- Google · Google: Gemini 4 Carbon: $4.0/$20.0, context 1048576
+- Google · Google: Gemini 4 Carbon (batch): $2.0/$10.0, context 1048576
+- Anthropic · Anthropic: Claude Fable 5.2: $8.0/$40.0, context 1000000
+- Anthropic · Anthropic: Claude Fable 5.2 (batch): $4.0/$20.0, context 1000000
+- Google · Google: Gemini Omni 1.2 Flash: $1.5/$9.0, context 131072
+- Google · Google: Gemini Omni 1.1 Flash: $1.5/$9.0, context 131072
+- Zhipu AI · Z.ai: GLM 5.3 FlashX Legal: $0.37/$1.25, context 1048576
+- Moonshot AI · MoonshotAI: Kimi K3.1 Pro (batch): $0.372/$5.583, context 1048576
+- DeepSeek · DeepSeek: DeepSeek V4.1 Flash 1017 (batch): $0.035/$0.149, context 1048576
+- xAI · SpaceXSI: Grok 4.7: $2.0/$6.0, context 500000
+- xAI · SpaceXSI: Grok 4.7 (batch): $1.6/$4.8, context 500000
+- Alibaba · Qwen: Qwen3.8 Max (0902) (batch): $1.15/$3.45, context 262144
+- Alibaba · Qwen: Qwen3.8 27B (batch): $0.16/$2.0, context 262144
+- xAI · SpaceXSI: Grok 4.6: $2.0/$6.0, context 500000
+- xAI · SpaceXSI: Grok 4.6 (batch): $1.6/$4.8, context 500000
+- xAI · SpaceXSI: Grok 4.5: $2.0/$6.0, context 500000
+- xAI · SpaceXSI: Grok 4.3: $1.25/$2.5, context 1000000
+- xAI · SpaceXSI: Grok 4.3 (batch): $1.0/$2.0, context 1000000
+- xAI · SpaceXSI: Grok 4.20 Multi-Agent: $1.25/$2.5, context 2000000
+- xAI · SpaceXSI: Grok 4.20: $1.25/$2.5, context 2000000
 
